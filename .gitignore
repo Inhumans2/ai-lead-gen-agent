@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment variables — NEVER commit API keys
+.env
+.env.local
+.env.*.local
+
+# Database files
+leads.db
+leads.db-shm
+leads.db-wal
+backups/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+npm-debug.log*
+
+# Patch scripts (internal, not needed by others)
+patch.cjs
+patch.py
+test-write.txt

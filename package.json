@@ -1,0 +1,29 @@
+{
+  "name": "lead-gen-agent",
+  "version": "1.0.0",
+  "description": "Multi-agent AI lead generation and conversion system",
+  "main": "index_new.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index_new.js",
+    "dev": "node --watch index_new.js",
+    "start:legacy": "node index.js",
+    "export": "node export.js",
+    "export:list": "node export.js --list"
+  },
+  "keywords": ["ai", "lead-generation", "anthropic", "agents"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.97.1",
+    "axios": "^1.16.1",
+    "better-sqlite3": "^11.10.0",
+    "chalk": "^5.4.1",
+    "cheerio": "^1.2.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.2",
+    "node-fetch": "^3.3.2",
+    "ora": "^8.2.0"
+  }
+}
